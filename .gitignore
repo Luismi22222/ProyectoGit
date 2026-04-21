@@ -1,0 +1,29 @@
+#Compilados Java
+*.class
+*.7ar
+*.war
+
+#- Carpetas de build
+bin/
+build/
+target/
+out/
+
+#- Eclipse
+.classpath
+.project
+.settings/
+
+# - IntelliJ IDEA
+.idea/
+*.iml
+
+# - Sistemas operativos
+
+.DS Store #macos
+
+Thumbs.db #Windows
+
+# - Logs
+*. 1og
+
